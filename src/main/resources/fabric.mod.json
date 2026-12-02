@@ -1,0 +1,19 @@
+{
+  "schemaVersion": 1,
+  "id": "targetesp",
+  "version": "${version}",
+  "name": "TargetESP",
+  "description": "Glowing animated Cursor ESP around the entity you are looking at. Client-side only.",
+  "authors": ["You"],
+  "license": "MIT",
+  "environment": "client",
+  "entrypoints": {
+    "client": ["com.targetesp.TargetESPClient"]
+  },
+  "depends": {
+    "fabricloader": ">=0.16.0",
+    "minecraft": "~1.21.1",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}
